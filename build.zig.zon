@@ -1,0 +1,19 @@
+.{
+    .name = .llmctx,
+    .version = "0.0.0",
+    .fingerprint = 0x466eb95559ac65d,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .dap = .{
+            .url = "git+https://github.com/sirkon/dap.git?ref=master#70e43e243d2cf098eec381409e6bc8b9166270c8",
+            .hash = "dap-0.0.28-XZkAIgZkEQCmsuI4M2C3HGi922GLuctljSSfcsBdHaHm",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
