@@ -14,12 +14,24 @@ cd llmctx
 zig build -Doptimize=ReleaseFast --prefix ~/.local
 ```
 
+or
+
+```bash
+mise use -g zig-build:git+https://github.com/sirkon/llmctx@v0.0.2
+```
+
+You'll need to install zig build plugin first though:
+
+```bash
+mise plugin install zig-build https://github.com/deevus/mise-zig-build
+```
+
 ### Shell completion
 
 Install completion for your shell (`bash`, `zsh`, or `fish`):
 
 ```bash
-llmctx completion install zsh
+llmctx completion -i zsh
 ```
 
 Or print the completion script to source it manually:

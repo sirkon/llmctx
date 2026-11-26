@@ -1,6 +1,6 @@
 .{
     .name = .llmctx,
-    .version = "0.0.1",
+    .version = "0.0.2",
     .fingerprint = 0x466eb95559ac65d,
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
