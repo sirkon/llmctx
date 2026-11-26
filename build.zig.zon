@@ -1,12 +1,12 @@
 .{
     .name = .llmctx,
-    .version = "0.0.0",
+    .version = "0.0.1",
     .fingerprint = 0x466eb95559ac65d,
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
         .dap = .{
-            .url = "git+https://github.com/sirkon/dap.git?ref=master#70e43e243d2cf098eec381409e6bc8b9166270c8",
-            .hash = "dap-0.0.28-XZkAIgZkEQCmsuI4M2C3HGi922GLuctljSSfcsBdHaHm",
+            .url = "git+https://github.com/sirkon/dap.git?ref=master#ae79c6dfa5bd97ffadbe459cf4f7c815a4181e2c",
+            .hash = "dap-0.0.30-XZkAIoqkEQDesdJezubLxFTW3ra-3HByzzG3bkHDr7YS",
         },
     },
     .paths = .{

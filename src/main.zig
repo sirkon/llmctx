@@ -263,7 +263,7 @@ pub fn main(init: std.process.Init) !void {
     var diag: dap.Diag = .{};
     defer diag.deinit(arena);
 
-    var cli = try CLI.parse(arena, init.minimal.environ, null, args[1..], &diag);
+    var cli = try CLI.parse(arena, init, null, args[1..], &diag);
     defer CLI.deinit(&cli, arena);
 
     var stderr_buffer: [1024]u8 = undefined;
@@ -312,14 +312,13 @@ pub fn main(init: std.process.Init) !void {
 
 fn completeContextNames(
     allocator: std.mem.Allocator,
+    init: std.process.Init,
     cur: []const u8,
     line: []const []const u8,
 ) anyerror![]const dap.Completion.Suggestion {
     _ = cur;
     _ = line;
 
-    const init = process_state orelse
-        return allocator.alloc(dap.Completion.Suggestion, 0);
     const root = store_module.defaultRoot(allocator, init.minimal.environ) catch |err| switch (err) {
         error.OutOfMemory => return error.OutOfMemory,
         error.CacheDirUnavailable => return allocator.alloc(dap.Completion.Suggestion, 0),

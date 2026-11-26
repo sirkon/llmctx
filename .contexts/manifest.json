@@ -1,4 +1,8 @@
 {
+  "dap": {
+    "version": 2,
+    "path": ".contexts/DAP.md"
+  },
   "mailbox": {
     "version": 1,
     "path": ".contexts/MAILBOX.md"
