@@ -17,7 +17,7 @@ zig build -Doptimize=ReleaseFast --prefix ~/.local
 or
 
 ```bash
-mise use -g zig-build:git+https://github.com/sirkon/llmctx@v0.0.2
+mise use -g zig-build:git+https://github.com/sirkon/llmctx@latest
 ```
 
 You'll need to install zig build plugin first though:
